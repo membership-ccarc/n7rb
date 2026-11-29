@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { ButtonLink } from "@/components/ui";
-import { CONTACT_EMAIL_ADDRESS, LINKS, NERDS_ON_A_HIKE_BADGE, PLACES, TECHNICIAN_CLASS, type CardImage } from "@/lib/site-data";
+import { CONTACT_EMAIL_ADDRESS, decemberNewsletter, LINKS, NERDS_ON_A_HIKE_BADGE, PLACES, TECHNICIAN_CLASS, type CardImage } from "@/lib/site-data";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
@@ -27,6 +27,16 @@ export default function NewsPage() {
       <div className="mx-auto mt-12 max-w-4xl">
         <h2 className="text-3xl font-black text-mountain-900">Recent Updates</h2>
         <div className="mt-7 space-y-5">
+          <NewsItem id="december-2026-newsletter" date="November 29, 2026" title="December CCARC Newsletter — Portable radio, a race-tested go-box, and W1AW/7">
+            <p>Four visitors without amateur radio licenses joined us for the first Nerds On A Hike in the Scratchgravel Hills. Brett Penner (N7SKI) recaps the outing, including portable contacts from the Helena valley to stations in Europe.</p>
+            <ul className="mt-4 list-disc space-y-2 pl-6">
+              <li>Rob Hooper (KI4NCT) shows how he built the self-contained radio go-box he used for safety boat communications at the Thunder on the Snake River Jetboat Race.</li>
+              <li>Eric Webb (KE7NLU) shares how club members built solar-powered MeshCore repeaters for off-grid text messaging.</li>
+              <li>Stacy Webb (KK7CJV) is looking for ARRL members to operate CW, digital, or SSB for Montana’s W1AW/7 activation, December 2–9.</li>
+            </ul>
+            <p className="mt-4">The issue also congratulates three newly licensed operators and shares how a repeater call reached an elk camp without cell service.</p>
+            <p className="mt-4"><a className={linkClasses} href={decemberNewsletter.href} target="_blank" rel="noopener noreferrer">Read the December newsletter (PDF) →</a></p>
+          </NewsItem>
           <NewsItem date="November 14, 2026" title="November Club Meeting Minutes Available">
             The minutes from the November 2, 2026 CCARC club meeting are now available. <a className={linkClasses} href="/docs/CCARC_November_2026_Minutes.pdf" download>Download the November meeting minutes (PDF) →</a>
           </NewsItem>

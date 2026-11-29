@@ -12,7 +12,7 @@ export function NewsletterArchive() {
         <p className="text-sm font-bold uppercase tracking-wide text-pine-700">Latest Edition</p>
         <h3 className="mt-3 text-2xl font-black text-mountain-900">{latest.title} Newsletter</h3>
         <p className="mt-3 leading-7 text-stonewarm-700">
-          Read the latest CCARC newsletter for club updates, event notes, local radio activity, and member contributions.
+          {latest.description}
         </p>
         <div className="mt-5 flex flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row">
           <TrackedNewsletterLink
