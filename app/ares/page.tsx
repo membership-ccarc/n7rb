@@ -60,6 +60,30 @@ const frequencySections = [
   },
 ] as const;
 
+const partnerAgencies = [
+  {
+    title: "Lewis and Clark Public Health",
+    description:
+      "Emergency preparedness guidance for households in Lewis and Clark County, from the county's public health department.",
+    href: "https://www.lccountymt.gov/Government/Public-Health/Emergency-Preparedness",
+    linkLabel: "Public Health Emergency Preparedness",
+  },
+  {
+    title: "Lewis and Clark County Emergency Management",
+    description:
+      "The county's emergency management office maintains the County Emergency Operations Plan, whose communications annex (ESF-2) includes ARES, along with the county's disaster mitigation plans.",
+    href: "https://www.lccountymt.gov/Emergency-Management",
+    linkLabel: "County Emergency Management",
+  },
+  {
+    title: "Montana Disaster & Emergency Services",
+    description:
+      "Montana DES coordinates statewide emergency management. Its preparedness pages cover making a family plan, building a kit, evacuating, and signing up for local alerts.",
+    href: "https://des.mt.gov/Preparedness/Hazard-and-Disaster-Preparedness",
+    linkLabel: "Montana DES Preparedness",
+  },
+] as const;
+
 export default function AresPage() {
   return (
     <section className="bg-stonewarm-50 px-4 py-12 sm:px-6 lg:px-8">
@@ -127,6 +151,23 @@ export default function AresPage() {
         >
           Download the Family Emergency Communication Plan (PDF)
         </a>
+      </div>
+
+      <div className="mx-auto mt-10 max-w-7xl">
+        <h2 className="text-2xl font-black text-mountain-900">Partner Agencies &amp; Preparedness Resources</h2>
+        <p className="mt-3 max-w-4xl leading-7 text-stonewarm-700">
+          LCARES supports the county and state agencies that lead emergency planning and response in our area. Their sites are the best place for local alerts, hazard information, and official guidance. Links open agency websites in a new tab.
+        </p>
+        <div className="mt-6 grid gap-5 lg:grid-cols-3">
+          {partnerAgencies.map((agency) => (
+            <InfoCard key={agency.href} title={agency.title}>
+              <p>{agency.description}</p>
+              <div className="mt-5">
+                <ButtonLink href={agency.href} variant="light">{agency.linkLabel}</ButtonLink>
+              </div>
+            </InfoCard>
+          ))}
+        </div>
       </div>
 
       <div className="mx-auto mt-10 max-w-7xl rounded-lg bg-white p-6 shadow-sm">
