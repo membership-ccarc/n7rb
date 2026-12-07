@@ -234,30 +234,30 @@ export default function Home() {
 
       <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl">
-          <p className="text-sm font-bold uppercase tracking-wide text-pine-700">Join Us This December</p>
+          <p className="text-sm font-bold uppercase tracking-wide text-pine-700">Join Us This January</p>
           <div className="mt-3 grid gap-8 lg:grid-cols-[0.72fr_1.28fr] lg:items-start">
             <div>
               <h2 className="text-3xl font-black text-mountain-900 sm:text-4xl">Upcoming Club Events</h2>
               <p className="mt-4 text-lg leading-8 text-stonewarm-700">
-                Head outdoors for a portable radio adventure, then meet fellow operators at our next club meeting.
+                Start the new year at our first club meeting of 2027, then join us outdoors for a portable radio adventure.
               </p>
             </div>
             <div className="grid gap-5 md:grid-cols-2">
               <div>
-                <InfoCard title="December 5: Nerds on a Hike" image={NERDS_ON_A_HIKE_BADGE}>
-                  <p className="font-bold text-mountain-900">Saturday, December 5, 2026 · 10:00 AM · Head Lane Trailhead</p>
-                  <p className="mt-3">Local hams will lead a 2.4-mile round-trip hike (about 880 feet of elevation gain) and set up portable radio stations at the summit of Scratchgravel Hills for a Summits On The Air (SOTA) and Parks On The Air (POTA) activation. Step up to the mic and make a contact yourself. No license or experience needed!</p>
-                  <div className="mt-5 flex flex-wrap gap-3">
-                    <ButtonLink href="/news#nerds-on-a-hike-december" variant="light">Hike Details</ButtonLink>
+                <InfoCard title="January 4: Club Meeting">
+                  <p className="font-bold text-mountain-900">Monday, January 4, 2027 · 7:00–8:00 PM</p>
+                  <p className="mt-3">Join us at the {SITE.meetingAddress}, or online via Google Meet. All times are local to Helena.</p>
+                  <div className="mt-5">
+                    <ButtonLink href="/meetings-nets" variant="light">Meeting Details</ButtonLink>
                   </div>
                 </InfoCard>
               </div>
               <div>
-                <InfoCard title="December 7: Club Meeting">
-                  <p className="font-bold text-mountain-900">Monday, December 7, 2026 · 7:00–8:00 PM</p>
-                  <p className="mt-3">Join us at the {SITE.meetingAddress}, or online via Google Meet. All times are local to Helena.</p>
-                  <div className="mt-5">
-                    <ButtonLink href="/meetings-nets" variant="light">Meeting Details</ButtonLink>
+                <InfoCard title="January: Nerds on a Hike" image={NERDS_ON_A_HIKE_BADGE}>
+                  <p className="font-bold text-mountain-900">Date to be announced</p>
+                  <p className="mt-3">The first Saturday of January falls right after New Year&apos;s Day, so we&apos;ll announce the date soon. January&apos;s hike will be a Parks On The Air (POTA) activation. Step up to the mic and make a contact yourself. No license or experience needed!</p>
+                  <div className="mt-5 flex flex-wrap gap-3">
+                    <ButtonLink href="/news#nerds-on-a-hike-december-recap" variant="light">See How December Went</ButtonLink>
                   </div>
                 </InfoCard>
               </div>
