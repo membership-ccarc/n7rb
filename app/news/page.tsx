@@ -27,6 +27,12 @@ export default function NewsPage() {
       <div className="mx-auto mt-12 max-w-4xl">
         <h2 className="text-3xl font-black text-mountain-900">Recent Updates</h2>
         <div className="mt-7 space-y-5">
+          <NewsItem id="nerds-on-a-hike-december-recap" date="December 7, 2026" image={NERDS_ON_A_HIKE_BADGE} title="From a Helena Hilltop to Newfoundland, N7RB Was on the Air!">
+            <p>On December 5, Devin (N7HNT), Brett (N7SKI), Kendall (KM7IFU), and Allen (KH7AL) hiked up South Scratchgravel Hills for our latest Nerds on a Hike outing. We activated the site for both Parks on the Air (POTA) and Summits on the Air (SOTA) using N7RB, the Capital City Amateur Radio Club callsign.</p>
+            <p className="mt-4">Two operators logged 129 contacts in under two hours across four bands using voice and Morse code, while a third chased amateur radio satellites. We worked stations around Helena and across the U.S. and Canada, including VO1AW in Newfoundland. The log also includes three summit-to-summit and three park-to-park contacts.</p>
+            <p className="mt-4">Getting N7RB on the air is one way we&apos;re bringing more people into the club and helping new hams get comfortable making contacts. If you&apos;re newly licensed or just curious about ham radio, come along on our next hike. We&apos;ll show you how we set up a portable station and help you make a contact.</p>
+            <p className="mt-4">Did you work N7RB that Saturday? Email your callsign to <a className={linkClasses} href={`mailto:${CONTACT_EMAIL_ADDRESS}?subject=I%20worked%20N7RB%20on%20December%205`}>{CONTACT_EMAIL_ADDRESS}</a> and tell us where you were operating. Thanks for getting us in your log. 73!</p>
+          </NewsItem>
           <NewsItem id="december-2026-newsletter" date="November 29, 2026" title="December CCARC Newsletter — Portable radio, a race-tested go-box, and W1AW/7">
             <p>Four visitors without amateur radio licenses joined us for the first Nerds On A Hike in the Scratchgravel Hills. Brett Penner (N7SKI) recaps the outing, including portable contacts from the Helena valley to stations in Europe.</p>
             <ul className="mt-4 list-disc space-y-2 pl-6">

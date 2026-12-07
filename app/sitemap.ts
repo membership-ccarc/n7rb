@@ -15,7 +15,7 @@ const routes = [
   { path: "/join-contact", updated: "2026-11-19" },
   { path: "/join-contact/membership-application", updated: "2026-10-08" },
   { path: "/meetings-nets", updated: "2026-10-26" },
-  { path: "/news", updated: "2026-11-29" },
+  { path: "/news", updated: "2026-12-07" },
   { path: "/newsletter", updated: "2026-11-29" },
   { path: "/privacy", updated: "2026-08-12" },
   { path: "/testing", updated: "2026-10-23" },
