@@ -35,8 +35,55 @@ const markdown = new Marked({
       const tabAttrs = opensNewTab ? ' target="_blank" rel="noopener noreferrer"' : "";
       return `<a href="${escapeAttr(href)}"${titleAttr}${tabAttrs}>${text}</a>`;
     },
+    // A photo on its own line stands alone, not inside a paragraph.
+    paragraph({ tokens }) {
+      const content = this.parser.parseInline(tokens);
+      const photoOnly = tokens.length > 0 && tokens.every((token) => token.type === "image" || (token.type === "text" && !token.raw.trim()));
+      return photoOnly ? `${content}\n` : `<p>${content}</p>\n`;
+    },
+    // ![Description of the photo](/news/photo.jpg "Optional caption") becomes a full-width photo.
+    image({ href, title, text }) {
+      const size = readImageSize(href);
+      const sizeAttrs = size ? ` width="${size.width}" height="${size.height}"` : "";
+      const img = `<img src="${escapeAttr(href)}" alt="${escapeAttr(text)}"${sizeAttrs} loading="lazy" decoding="async">`;
+      return title ? `<figure>${img}<figcaption>${title}</figcaption></figure>` : `<figure>${img}</figure>`;
+    },
   },
 });
+
+// Reads a photo's width and height from its file in public/, so the page doesn't jump
+// while it loads. Handles JPEG and PNG; other formats just load without a set size.
+function readImageSize(href: string): { width: number; height: number } | undefined {
+  if (!href.startsWith("/")) return undefined;
+  const file = path.join(process.cwd(), "public", decodeURI(href.split(/[?#]/)[0]));
+  if (!fs.existsSync(file)) {
+    throw new Error(`A news post shows the photo ${href}, but there's no file at public${href}.`);
+  }
+  const data = fs.readFileSync(file);
+
+  if (data.length > 24 && data.toString("ascii", 1, 4) === "PNG") {
+    return { width: data.readUInt32BE(16), height: data.readUInt32BE(20) };
+  }
+
+  if (data[0] === 0xff && data[1] === 0xd8) {
+    let offset = 2;
+    while (offset + 9 < data.length) {
+      if (data[offset] !== 0xff) {
+        offset += 1;
+        continue;
+      }
+      const marker = data[offset + 1];
+      const length = data.readUInt16BE(offset + 2);
+      // Start-of-frame markers hold the dimensions (excluding DHT, JPG and DAC).
+      if (marker >= 0xc0 && marker <= 0xcf && marker !== 0xc4 && marker !== 0xc8 && marker !== 0xcc) {
+        return { height: data.readUInt16BE(offset + 5), width: data.readUInt16BE(offset + 7) };
+      }
+      offset += 2 + length;
+    }
+  }
+
+  return undefined;
+}
 
 function escapeAttr(value: string) {
   return value.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
