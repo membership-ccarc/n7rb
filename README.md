@@ -146,7 +146,8 @@ inline scripts for static rendering compatibility and is not a strict XSS policy
 - `app/join-contact/page.tsx`: join/contact page with working contact form (client component)
 - `app/testing/page.tsx`: exam testing information
 - `app/meetings-nets/page.tsx`: meetings, nets, repeater, Slack promo
-- `app/news/page.tsx`: dated club news, activity updates, minutes, and calls to action
+- `content/news/`: one Markdown file per news post; see `content/news/README.md` for how to add one
+- `app/news/page.tsx` and `lib/news.ts`: render the News page from those files
 - `app/ares/page.tsx`: ARES/LCARES landing page
 - `app/about/page.tsx`: club overview
 - `app/about/n7rb-bio/page.tsx`: explanation/history for N7RB
