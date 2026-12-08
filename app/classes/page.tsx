@@ -7,8 +7,8 @@ import { courseSchemas } from "@/lib/structured-data";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
-  title: "Classes",
-  description: "Free Technician License Class in Helena, Montana, starting Wednesday, February 3, 2027 at the DoubleTree by Hilton Helena Downtown. Six Wednesday evenings, limited to 20 students. Register early to reserve your seat.",
+  title: { absolute: "Free Ham Radio License Class in Helena, MT | CCARC" },
+  description: `Free beginner ham radio (Technician) license class in downtown Helena. ${TECHNICIAN_CLASS.scheduleLabel}. Limited to ${TECHNICIAN_CLASS.capacity} students; register to save your seat.`,
   path: "/classes",
 });
 

@@ -4,8 +4,8 @@ import { EXAM_FEE_USD, FCC_APPLICATION_FEE_USD, licenseLevels, LINKS } from "@/l
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
-  title: "Get Licensed",
-  description: "Beginner-friendly guide to getting an amateur radio license with CCARC in Helena, Montana.",
+  title: { absolute: "How to Get a Ham Radio License in Helena, MT | CCARC" },
+  description: "Step-by-step guide to getting your ham radio license in Helena, Montana: license levels, free classes or self-study, exam fees, and getting your call sign.",
   path: "/get-licensed",
 });
 

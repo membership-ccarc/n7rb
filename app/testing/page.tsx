@@ -6,8 +6,8 @@ import { examSessionSchema } from "@/lib/structured-data";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
-  title: "Testing",
-  description: "In-person Volunteer Examiner amateur radio testing information for Helena, Montana.",
+  title: { absolute: "Ham Radio License Exams in Helena, MT | CCARC" },
+  description: `Take your ham radio license exam in person in Helena, Montana. Technician, General and Amateur Extra exams by volunteer examiners; $${EXAM_FEE_USD} exam fee. Dates and registration.`,
   path: "/testing",
 });
 

@@ -21,10 +21,16 @@ type PageMetadataInput = {
   title: NonNullable<Metadata["title"]>;
   description: string;
   path: string;
-  // Defaults to "<title> | CCARC Helena, Montana" and the page description.
+  // Defaults to the absolute title if one is set, else "<title> | CCARC Helena, Montana",
+  // and the page description.
   ogTitle?: string;
   ogDescription?: string;
 };
+
+function defaultOgTitle(title: PageMetadataInput["title"]) {
+  if (typeof title === "object" && "absolute" in title && title.absolute) return title.absolute;
+  return `${typeof title === "string" ? title : SITE.name} | ${SITE.shortName} Helena, Montana`;
+}
 
 export function pageMetadata({ title, description, path, ogTitle, ogDescription }: PageMetadataInput): Metadata {
   return {
@@ -33,7 +39,7 @@ export function pageMetadata({ title, description, path, ogTitle, ogDescription 
     alternates: { canonical: path },
     openGraph: {
       ...defaultOpenGraph,
-      title: ogTitle ?? `${typeof title === "string" ? title : SITE.name} | ${SITE.shortName} Helena, Montana`,
+      title: ogTitle ?? defaultOgTitle(title),
       description: ogDescription ?? description,
       url: path,
     },
