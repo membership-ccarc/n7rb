@@ -9,8 +9,8 @@ import { pageMetadata } from "@/lib/metadata";
 export const revalidate = 3600;
 
 export const metadata = pageMetadata({
-  title: "Meetings & Nets",
-  description: "CCARC club meetings, local nets, repeater information, and meeting location in Helena, Montana.",
+  title: { absolute: "Helena Ham Radio Nets, Repeaters & Meetings | CCARC" },
+  description: "Helena-area ham radio nets, repeater information and CCARC's monthly club meeting, in person or on Google Meet. Net times, frequencies and how to check in.",
   path: "/meetings-nets",
 });
 

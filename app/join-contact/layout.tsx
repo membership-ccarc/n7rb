@@ -2,12 +2,11 @@ import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
   title: {
-    default: "Join / Contact",
+    absolute: "Join the Helena Ham Radio Club | CCARC",
     template: "%s | CCARC | N7RB Helena, Montana",
   },
-  description: "Join or contact the Capital City Amateur Radio Club in Helena, Montana.",
+  description: "Join the Capital City Amateur Radio Club in Helena, Montana. Apply for membership, ask a beginner question, or get in touch with the club.",
   path: "/join-contact",
-  ogTitle: "Join / Contact | CCARC Helena, Montana",
 });
 
 export default function JoinContactLayout({ children }: Readonly<{ children: React.ReactNode }>) {

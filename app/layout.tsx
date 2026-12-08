@@ -16,11 +16,11 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   title: {
-    default: "Capital City Amateur Radio Club | N7RB Helena, Montana",
+    default: "Capital City Amateur Radio Club | Helena, MT Ham Radio Club",
     template: "%s | CCARC | N7RB Helena, Montana",
   },
   description:
-    "Discover amateur radio in Helena, Montana with the Capital City Amateur Radio Club. Learn licensing, meetings, exams, nets, emergency communications, and outdoor radio.",
+    "Helena, Montana's ham radio club (N7RB). Free license classes, local exam sessions, weekly nets, emergency communications and outdoor radio. Newcomers welcome.",
   keywords: [
     "amateur radio Helena Montana",
     "ham radio Helena",
