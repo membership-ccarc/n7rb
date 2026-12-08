@@ -6,7 +6,7 @@ import { getLatestNewsDate } from "@/lib/news";
 // Bump it (YYYY-MM-DD) when you change a page's content.
 const routes = [
   { path: "", updated: "2026-12-07" },
-  { path: "/about", updated: "2026-11-16" },
+  { path: "/about", updated: "2026-12-08" },
   { path: "/about/n7rb-bio", updated: "2026-08-19" },
   { path: "/ares", updated: "2026-12-03" },
   { path: "/ares/ares-training", updated: "2026-07-21" },
