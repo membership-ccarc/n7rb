@@ -45,6 +45,21 @@ image: nerds-on-a-hike
 
 Links to other websites and to PDFs open in a new tab automatically.
 
+## Adding a photo
+
+1. Put the photo in `public/news/`, named with lowercase letters, numbers,
+   and dashes, like `public/news/january-hike-summit.jpg`. Use a JPEG or PNG
+   about 1,400 pixels wide; full-size phone photos load slowly.
+2. On its own line in the post, between blank lines, write:
+
+```
+![Who and what is in the photo](/news/january-hike-summit.jpg "Optional caption shown under the photo")
+```
+
+The part in square brackets describes the photo for people using screen
+readers, so say who and what is in it. The caption in quotes is optional.
+If the photo file is missing, the site won't publish the change.
+
 ## If something's wrong
 
 If a post is missing its date or title, or the date isn't YYYY-MM-DD, the

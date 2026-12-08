@@ -59,6 +59,7 @@ const postBodyClasses = [
   "[&_strong]:font-bold [&_strong]:text-mountain-900",
   "[&_ul]:list-disc [&_ul]:space-y-2 [&_ul]:pl-6 [&_ol]:list-decimal [&_ol]:space-y-2 [&_ol]:pl-6",
   "[&_h4]:pt-1 [&_h4]:text-lg [&_h4]:font-bold [&_h4]:text-mountain-900",
+  "[&_figure]:pt-2 [&_img]:h-auto [&_img]:w-full [&_img]:rounded-lg [&_figcaption]:mt-2 [&_figcaption]:text-sm [&_figcaption]:leading-6 [&_figcaption]:text-stonewarm-700",
 ].join(" ");
 
 function NewsItem({ id, date, dateTime, title, image, html }: { id: string; date: string; dateTime: string; title: string; image?: CardImage; html: string }) {
