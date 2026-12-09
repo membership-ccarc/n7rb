@@ -70,11 +70,11 @@ export const FCC_APPLICATION_FEE_USD = 35;
 export const CLASS_SIGNUP_URL = "/classes#class-signup-form";
 export const TESTING_REGISTRATION_URL = "https://hamstudy.org/sessions/59601/inperson";
 export const MEMBERSHIP_FORM_URL = "/join-contact/membership-application";
-// Online dues/donation buttons on /join-contact. To launch: swap the three links below for the live
-// Stripe links, then set `enabled: true`. The buttons hide themselves on `hideOn` (Helena time),
-// when pro-rated dues need new payment links; set a new date when those links go in.
+// Online dues buttons on /dues, and the dues reminder on /join-contact. They hide themselves on
+// `hideOn` (Helena time), when pro-rated dues need new payment links; set a new date when those
+// links go in. The donation button and check instructions on /dues stay up all year.
 export const DUES_PAYMENTS = {
-  enabled: false,
+  enabled: true,
   hideOn: "2027-04-01",
 } as const;
 
@@ -83,10 +83,10 @@ export function duesPaymentsVisible(now = new Date()) {
   return DUES_PAYMENTS.enabled && today < DUES_PAYMENTS.hideOn;
 }
 
-// Stripe payment links for 2027 dues and donations. These are TEST-mode links (buy.stripe.com/test_…).
-export const DUES_SINGLE_URL = "https://buy.stripe.com/test_00w14ncZKaNJ7Cn0sN1ZS09";
-export const DUES_FAMILY_URL = "https://buy.stripe.com/test_eVq8wP4te1d909V6Rb1ZS0a";
-export const DONATION_URL = "https://donate.stripe.com/test_28E7sLf7S9JF6yj4J31ZS0d";
+// Live Stripe payment links for 2027 dues and donations.
+export const DUES_SINGLE_URL = "https://buy.stripe.com/dRmdRb7Xz0wf8IHbR72cg00";
+export const DUES_FAMILY_URL = "https://buy.stripe.com/00wbJ33HjceXbUT2gx2cg01";
+export const DONATION_URL = "https://donate.stripe.com/14A8wRb9La6P2kj1ct2cg02";
 export const ONLINE_MEETING_URL = "https://meet.google.com/zfs-ctwp-bax";
 export const CONTACT_EMAIL = `mailto:${CONTACT_EMAIL_ADDRESS}?subject=CCARC%20Website%20Inquiry`;
 export const N7RB_HISTORY_URL = "/about/n7rb-bio";

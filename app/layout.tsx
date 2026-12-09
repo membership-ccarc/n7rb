@@ -88,6 +88,14 @@ function Footer() {
               Privacy
             </Link>
           </p>
+          <p className="mt-2 text-sm">
+            <Link
+              className="font-bold text-white underline decoration-stonewarm-100 underline-offset-4 hover:decoration-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+              href="/dues"
+            >
+              Pay Dues or Donate
+            </Link>
+          </p>
         </div>
       </div>
     </footer>

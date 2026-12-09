@@ -50,6 +50,7 @@ export async function GET() {
     page("/about", "About CCARC", "Mission, officers, nonprofit registration, and history."),
     page("/about/n7rb-bio", "History of N7RB", "The story of Dick Beaton, N7RB, whose callsign the club carries."),
     page("/join-contact", "Join / Contact", "Sign up for club updates, contact the club, or apply for membership."),
+    page("/dues", "Pay Dues or Donate", "Pay annual club dues online or by check, or make a tax-deductible donation."),
     "",
   ].join("\n");
 
