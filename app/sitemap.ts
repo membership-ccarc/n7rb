@@ -12,8 +12,9 @@ const routes = [
   { path: "/ares/ares-training", updated: "2026-07-21" },
   { path: "/ares/field-operations-guides", updated: "2026-07-21" },
   { path: "/classes", updated: "2026-11-05" },
+  { path: "/dues", updated: "2026-12-09" },
   { path: "/get-licensed", updated: "2026-11-05" },
-  { path: "/join-contact", updated: "2026-11-19" },
+  { path: "/join-contact", updated: "2026-12-09" },
   { path: "/join-contact/membership-application", updated: "2026-10-08" },
   { path: "/meetings-nets", updated: "2026-10-26" },
   // Updates itself from the newest post in content/news.

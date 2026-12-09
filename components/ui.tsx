@@ -7,7 +7,7 @@ import { faqSchema } from "@/lib/structured-data";
 type ButtonLinkProps = {
   href: string;
   children: React.ReactNode;
-  variant?: "primary" | "secondary" | "light";
+  variant?: "primary" | "secondary" | "light" | "outline";
   openInNewTab?: boolean;
 };
 
@@ -18,6 +18,7 @@ export function ButtonLink({ href, children, variant = "primary", openInNewTab =
     primary: "bg-pine-700 text-white hover:bg-pine-900 focus-visible:outline-pine-900",
     secondary: "bg-gold-300 text-mountain-900 hover:bg-gold-500 focus-visible:outline-gold-500",
     light: "bg-white text-mountain-900 ring-1 ring-stonewarm-100 hover:bg-stonewarm-50 focus-visible:outline-pine-700",
+    outline: "bg-white text-pine-700 ring-2 ring-inset ring-pine-700 hover:bg-pine-50 focus-visible:outline-pine-900",
   };
 
   if (shouldOpenInNewTab) {
