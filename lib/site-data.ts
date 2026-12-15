@@ -86,7 +86,7 @@ export function duesPaymentsVisible(now = new Date()) {
 // Live Stripe payment links for 2027 dues and donations.
 export const DUES_SINGLE_URL = "https://buy.stripe.com/dRmdRb7Xz0wf8IHbR72cg00";
 export const DUES_FAMILY_URL = "https://buy.stripe.com/00wbJ33HjceXbUT2gx2cg01";
-export const DONATION_URL = "https://donate.stripe.com/14A8wRb9La6P2kj1ct2cg02";
+export const DONATION_URL = "https://donate.stripe.com/5kQ6oJ0v77YH5wv4oF2cg03";
 export const ONLINE_MEETING_URL = "https://meet.google.com/zfs-ctwp-bax";
 export const CONTACT_EMAIL = `mailto:${CONTACT_EMAIL_ADDRESS}?subject=CCARC%20Website%20Inquiry`;
 export const N7RB_HISTORY_URL = "/about/n7rb-bio";
